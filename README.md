@@ -1,74 +1,101 @@
-<p align="center">
-  <img src="docs/readme-banner.jpg" alt="AdHalo Ad Blocker: Ads gone. Web glows." width="100%">
-</p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - AdHalo Ad Blocker</title>
+<meta name="description" content="Privacy Policy for the AdHalo Ad Blocker Chrome extension.">
+<meta name="robots" content="index,follow">
+<style>
+body{margin:0;background:#f8f7fc;color:#1f2937;font:16px/1.7 "Segoe UI",system-ui,-apple-system,sans-serif}
+header{background:linear-gradient(135deg,#1e1b4b,#4c1d95);color:#fff;padding:28px 20px}
+.w{max-width:800px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px}
+.brand svg{width:40px;height:40px}
+h1{font-size:34px;margin:18px 0 4px;letter-spacing:-.5px}
+.meta{color:#ddd6fe;font-size:14px}
+main{background:#fff;max-width:800px;margin:-12px auto 40px;padding:32px 36px;border-radius:14px;border:1px solid #ece9f5;box-shadow:0 6px 24px rgba(76,29,149,.06)}
+h2{font-size:21px;margin:30px 0 8px;color:#4c1d95}
+h2:first-child{margin-top:0}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px}
+th,td{text-align:left;border:1px solid #e5e7eb;padding:8px 10px;vertical-align:top}
+th{background:#f5f3ff}
+.box{background:#f5f3ff;border-left:4px solid #7c3aed;padding:12px 16px;border-radius:6px}
+a{color:#6d28d9}
+footer{text-align:center;color:#6b7280;font-size:14px;padding:0 20px 40px}
+@media(max-width:600px){main{padding:22px 18px}h1{font-size:28px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<div class="brand"><svg viewBox="0 0 128 128"><defs>
+<linearGradient id="fl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+<linearGradient id="fd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#4c1d95"/></linearGradient>
+<radialGradient id="fr" cx=".3" cy=".22" r=".8"><stop offset="0" stop-color="#ddd6fe" stop-opacity="0.85"/><stop offset=".55" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+<linearGradient id="fb" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#2e1065" stop-opacity=".3"/></linearGradient></defs>
+<path d="M64 6l50 18v34c0 33-21 54-50 64C35 112 14 91 14 58V24z" fill="url(#fd)"/><path d="M64 6L14 24v34c0 33 21 54 50 64z" fill="url(#fl)"/><path d="M64 6l50 18v34c0 33-21 54-50 64C35 112 14 91 14 58V24z" fill="url(#fr)"/><path d="M64 6l50 18v34c0 33-21 54-50 64C35 112 14 91 14 58V24z" fill="url(#fb)"/>
+<path d="M64 10l46 16.5v20C90 52 66 50 18 46V26.5z" fill="#fff" opacity=".16"/>
+<path d="M64 6v116" stroke="#fff" stroke-opacity=".18" stroke-width="1.5"/>
+<path d="M64 17l40 14.5v27c0 26-17 43-40 51-23-8-40-25-40-51v-27z" fill="none" stroke="#fff" stroke-opacity="0.45" stroke-width="3.5"/>
+<path d="M44 63l14 14 27-29" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg>AdHalo Ad Blocker</div>
+<h1>Privacy Policy</h1>
+<div class="meta">Effective date: 1 December 2026 &nbsp;·&nbsp; Last updated: 1 December 2026</div>
+</div></header>
+<main>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Chrome-Extension-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome extension">
-  <img src="https://img.shields.io/badge/Manifest-V3-a855f7?style=for-the-badge" alt="Manifest V3">
-  <img src="https://img.shields.io/badge/Data%20collected-Zero-16a34a?style=for-the-badge" alt="Zero data collected">
-  <img src="https://img.shields.io/badge/Acceptable%20ads-None-c026d3?style=for-the-badge" alt="No acceptable ads">
-</p>
+<h2>1. Who we are</h2>
+<p>This Privacy Policy explains how the <b>AdHalo Ad Blocker</b> browser extension for Google Chrome ("AdHalo", "the extension", "we", "us") handles information. AdHalo is published on the Chrome Web Store by the developer account <b>prakashpro-ai</b>. This policy applies only to the AdHalo extension.</p>
 
-<p align="center">
-  <b>Block ads on YouTube and every website, plus pop-ups, trackers and cookie banners.</b><br>
-  Fast, lightweight and private. Everything runs inside your browser.
-</p>
+<h2>2. Summary</h2>
+<div class="box"><b>AdHalo does not collect, transmit, sell or share any personal or sensitive user data.</b> We have no servers that receive your data, no analytics, no telemetry, no advertising and no user accounts. All processing happens locally inside your browser.</div>
 
-<p align="center">
-  <a href="https://prakashpro-ai.github.io/adhalo/privacy-policy.html"><b>Privacy Policy</b></a> &nbsp;•&nbsp;
-  <a href="https://github.com/prakashpro-ai/adhalo/issues/new"><b>Report a problem</b></a> &nbsp;•&nbsp;
-  <a href="https://chromewebstore.google.com/detail/adhalo-ad-blocker-block-p/iophhmhcelellkoholjlgofpkjjoncgi"><b>Install from Chrome Web Store</b></a>
-</p>
+<h2>3. Information we collect</h2>
+<p>We do not collect any of the following: personally identifiable information, health, financial or authentication information, personal communications, location, web history, user activity (clicks, keystrokes, mouse movement) or website content.</p>
+<p>To block ads, the extension evaluates web addresses and page elements <b>locally on your device</b>. This information is processed in memory only, is never stored in a history and is never sent to us or any third party.</p>
 
-<br>
+<h2>4. Information stored on your device</h2>
+<p>The following data is saved only in Chrome's local extension storage on your computer, so the extension remembers your choices:</p>
+<table>
+<tr><th>Data</th><th>Purpose</th></tr>
+<tr><td>Settings (protection level, categories, theme)</td><td>Remember how you configured AdHalo</td></tr>
+<tr><td>Sites you pause, allow or choose to clean on close</td><td>Apply your per-site choices</td></tr>
+<tr><td>Custom filters and elements you hide</td><td>Keep hiding the content you chose</td></tr>
+<tr><td>Blocked-item counters (numbers only, no web addresses)</td><td>Show the count on the toolbar badge and popup</td></tr>
+</table>
+<p>You can change this data in AdHalo's Settings, reset the counters there, or delete everything by removing the extension.</p>
+<p><b>Chrome Sync (optional, off by default):</b> if you turn it on, your settings (not your browsing) are stored in your own Google account through Chrome Sync so they appear on your other computers. This is handled by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-<p align="center">
-  <img src="docs/readme-features.jpg" alt="AdHalo features" width="100%">
-</p>
+<h2>5. Network requests made by the extension</h2>
+<ul>
+<li><b>Filter list updates:</b> the extension downloads public ad-blocking filter lists from the addresses you choose (for example EasyList) when you add them and every 4 days to keep them current. These are ordinary downloads; no information about you is included. You can turn automatic updates off.</li>
+<li><b>SponsorBlock (optional, off by default):</b> if you turn it on, the extension sends only the first 4 characters of a SHA-256 hash of a YouTube video ID to sponsor.ajay.app to fetch skip times. Your identity and the video watched are not revealed.</li>
+<li><b>Report a broken site:</b> this button only opens a pre-filled GitHub issue page in a new tab. Nothing is sent unless you review and submit it yourself.</li>
+</ul>
 
-<br>
+<h2>6. How we use information</h2>
+<p>Because we do not collect user data, we do not use it for any purpose. We do not use or transfer user data for advertising, credit-worthiness or lending, or any purpose unrelated to the extension's single purpose of blocking ads and trackers.</p>
 
-<p align="center">
-  <img src="docs/readme-showcase.jpg" alt="AdHalo popup and a clean page" width="100%">
-</p>
+<h2>7. Sharing and selling</h2>
+<p>We do not sell, rent, trade or share user data with any third party.</p>
 
-## ✨ Features
+<h2>8. Permissions</h2>
+<p>AdHalo asks for access to all websites because ads, trackers and pop-ups can appear on any site. This access is used only to block and hide unwanted content locally. Chrome may describe some permissions as "read your browsing history": this is needed to count blocked items, close ad pop-up tabs and show the optional request logger. That information is processed in memory only and is never saved or sent. Other permissions (storage, scripting, browsing data cleanup, alarms, the right-click menu and, only if you turn on WebRTC protection, privacy settings) are used only for the features described in the Chrome Web Store listing.</p>
 
-| 🛡️ Blocking | 🎛️ Control | 🔒 Privacy |
-|---|---|---|
-| Ads, pop-ups, pop-unders and redirect ads | 4 levels per site: Off, Basic, Optimal, Strict | No data collected |
-| YouTube video ads and Twitch ads | Pause any site in one click | No analytics, telemetry or accounts |
-| Sponsored posts on Facebook, Instagram, X, LinkedIn, Reddit | Right-click: hide any element, block an image or frame | Tracking codes removed from links |
-| Trackers and fingerprinting scripts | Element zapper with undo | Cookies deleted on close (sites you pick) |
-| Cookie banners rejected automatically | Clean Read view for articles | WebRTC IP leak protection |
-| Malicious ads and fake CAPTCHA scams | Request logger and custom filters | No "acceptable ads" program |
+<h2>9. Data security and retention</h2>
+<p>Local settings stay on your device until you change them or uninstall the extension. Uninstalling AdHalo removes all of its locally stored data.</p>
 
-## 🖱️ Right-click menu
+<h2>10. Children's privacy</h2>
+<p>AdHalo does not knowingly collect any information from anyone, including children under 13.</p>
 
-Right-click anywhere on a page and choose **AdHalo**:
+<h2>11. Compliance</h2>
+<p>The use of information received from Google APIs adheres to the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
 
-- **Hide this element** - the item you clicked is pre-selected, press ↑ to grow the selection
-- **Block this image, video or frame everywhere**
-- **Open link without tracking** / **Copy clean link**
-- **Pause or resume on this site**, **Clean Read**, **See what was blocked**, **Report a broken site**
+<h2>12. Changes to this policy</h2>
+<p>If this policy changes, the updated version will be posted on this page with a new "Last updated" date.</p>
 
-## 📦 Install
-
-<a href="https://chromewebstore.google.com/detail/adhalo-ad-blocker-block-p/iophhmhcelellkoholjlgofpkjjoncgi"><img src="https://img.shields.io/badge/Install%20on-Chrome%20Web%20Store-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Install AdHalo from the Chrome Web Store"></a>
-
-1. Open the [AdHalo page on the Chrome Web Store](https://chromewebstore.google.com/detail/adhalo-ad-blocker-block-p/iophhmhcelellkoholjlgofpkjjoncgi) in desktop Chrome
-2. Click **Add to Chrome**
-3. Pin AdHalo from the puzzle icon 🧩 in the toolbar
-
-> New extension: if Chrome shows "Proceed with caution", that is normal for new developers. Click **Continue to install**.
-
-## 🔒 Privacy
-
-AdHalo does not collect, sell or share any personal data. Settings stay in your browser.
-Read the full [Privacy Policy](https://prakashpro-ai.github.io/adhalo/privacy-policy.html).
-
-## 💬 Support
-
-Something broken on a website? [Open an issue](https://github.com/prakashpro-ai/adhalo/issues/new) with the site address and what went wrong, or use **Report a broken site** in the AdHalo popup.
-
-<p align="center"><sub>Made with care by <a href="https://github.com/prakashpro-ai">prakashpro-ai</a></sub></p>
+<h2>13. Contact</h2>
+<p>Questions about this policy: <a href="https://github.com/prakashpro-ai/adhalo/issues">open an issue on GitHub</a>.</p>
+</main>
+<footer>© 2026 AdHalo Ad Blocker</footer>
+</body>
+</html>
